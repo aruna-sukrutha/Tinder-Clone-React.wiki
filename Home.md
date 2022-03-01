@@ -10,4 +10,6 @@ Initial application before executing "node server.js"
 ![swiping](https://user-images.githubusercontent.com/38745074/156254498-e4dda713-1fbd-4f09-befa-570ff24d0462.png)
 
 
+Backend data in Mongodb Atlas:
+![backend](https://user-images.githubusercontent.com/38745074/156255122-3adfbe95-20f1-46f8-8e3c-519d2a6bd3dc.JPG)
 
