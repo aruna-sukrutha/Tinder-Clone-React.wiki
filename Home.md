@@ -1,0 +1,13 @@
+Welcome to the Tinder-Clone-React wiki!
+
+Here are the pictures of the application:
+
+Initial application before executing "node server.js"
+![before backend](https://user-images.githubusercontent.com/38745074/156254501-b5fb77dd-5044-4d27-aca7-bf1f83ff40cf.png)
+
+![app](https://user-images.githubusercontent.com/38745074/156254499-f3282183-37bb-4bfa-a4aa-a92505a052ae.JPG)
+
+![swiping](https://user-images.githubusercontent.com/38745074/156254498-e4dda713-1fbd-4f09-befa-570ff24d0462.png)
+
+
+
