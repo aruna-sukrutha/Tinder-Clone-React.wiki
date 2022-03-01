@@ -1,5 +1,7 @@
 Welcome to the Tinder-Clone-React wiki!
 
+This is very similar to the Tinder app designed using React framework, express and Mongodb in backend
+
 Here are the pictures of the application:
 
 Initial application before executing "node server.js"
